@@ -2,7 +2,7 @@
 name: Werkelmax Access App
 description: Prüft Karten an Toren und Türen und öffnet sie, auch ohne Internet
 # Same as in package.json. Home Assistant only offers an update when this number is higher.
-version: "0.1.0"
+version: "0.1.1"
 slug: werkelmax_access_app
 arch:
   - aarch64

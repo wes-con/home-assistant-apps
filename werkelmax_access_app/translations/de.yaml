@@ -1,0 +1,12 @@
+configuration:
+  cloud_url:
+    name: Adresse von Werkelmax
+  pairing_code:
+    name: Kopplungscode
+    description: Zehn Minuten gültig. Nach dem Koppeln stehen die Tore mit ihrer ID im Protokoll. Danach hat er keine Wirkung mehr.
+  readers:
+    name: Leser
+    description: >-
+      Ein Eintrag je Leser. id: Name im Journal, gate_id: ID des Tors aus dem Protokoll,
+      direction: in oder out, host und port: Anschluss am Netzwerk-Wandler,
+      open_ms: so lange schaltet eine Karte den Ausgang ein, in Millisekunden.

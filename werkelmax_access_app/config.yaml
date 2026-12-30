@@ -1,0 +1,25 @@
+# Home Assistant app. `bun run build:home-assistant` puts it together in dist/home-assistant.
+name: Werkelmax Access App
+description: Prüft Karten an Toren und Türen und öffnet sie, auch ohne Internet
+# Same as in package.json. Home Assistant only offers an update when this number is higher.
+version: "0.1.0"
+slug: werkelmax_access_app
+arch:
+  - aarch64
+  - amd64
+# Gates should work as early as possible after a power cut.
+startup: services
+boot: auto
+options:
+  cloud_url: https://werkelmax.de
+  readers: []
+schema:
+  cloud_url: url
+  pairing_code: str?
+  readers:
+    - id: str
+      gate_id: str
+      direction: list(in|out)
+      host: str
+      port: port
+      open_ms: int(200,10000)

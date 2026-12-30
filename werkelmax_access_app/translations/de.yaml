@@ -10,3 +10,9 @@ configuration:
       Ein Eintrag je Leser. id: Name im Journal, gate_id: ID des Tors aus dem Protokoll,
       direction: in oder out, host und port: Anschluss am Netzwerk-Wandler,
       open_ms: so lange schaltet eine Karte den Ausgang ein, in Millisekunden.
+  doors:
+    name: Türen aus Home Assistant
+    description: >-
+      Türen, die Home Assistant schon öffnen kann. Sie lassen sich aus Werkelmax öffnen, Karten gelten
+      hier nicht. gate_id: ID des Tors aus dem Protokoll, entity_id: der Knopf in Home Assistant,
+      der kurz öffnet, zum Beispiel button.tuer_oeffnen.

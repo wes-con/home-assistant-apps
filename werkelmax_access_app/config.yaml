@@ -2,7 +2,7 @@
 name: Werkelmax Access App
 description: Prüft Karten an Toren und Türen und öffnet sie, auch ohne Internet
 # Same as in package.json. Home Assistant only offers an update when this number is higher.
-version: "0.4.0"
+version: "0.7.0"
 slug: werkelmax_access_app
 arch:
   - aarch64
@@ -12,10 +12,19 @@ startup: services
 boot: auto
 # To press the buttons entered under "doors", and for the devices chosen in Werkelmax. There is no narrower permission.
 homeassistant_api: true
+# To put our own integration into custom_components/werkelmax. There is no narrower permission. The app
+# leaves everything else in there alone.
+map:
+  - type: homeassistant_config
+    read_only: false
+# Home Assistant hands the integration the address and the key of this app. No port is open to the outside.
+discovery:
+  - werkelmax
 options:
   cloud_url: https://werkelmax.de
   readers: []
   doors: []
+  gates_in_home_assistant: true
 schema:
   cloud_url: url
   pairing_code: str?
@@ -29,3 +38,4 @@ schema:
   doors:
     - gate_id: str
       entity_id: match(^button\.[a-z0-9_]+$)
+  gates_in_home_assistant: bool

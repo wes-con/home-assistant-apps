@@ -16,3 +16,9 @@ configuration:
       Türen, die Home Assistant schon öffnen kann. Sie lassen sich aus Werkelmax öffnen, Karten gelten
       hier nicht. gate_id: ID des Tors aus dem Protokoll, entity_id: der Knopf in Home Assistant,
       der kurz öffnet, zum Beispiel button.tuer_oeffnen.
+  gates_in_home_assistant:
+    name: Tore in Home Assistant
+    description: >-
+      Zeigt die Tore des Standorts auch in Home Assistant. Dafür legt die App ihre Erweiterung in
+      custom_components/werkelmax ab, danach einmal Home Assistant neu starten. Welche Tore sich dort
+      öffnen lassen, legt ein Admin in Werkelmax fest. Ausgeschaltet entfernt die App sie wieder.
